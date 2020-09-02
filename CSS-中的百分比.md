@@ -84,6 +84,30 @@
   ```
   该情况下，p 元素的 line-height 为 24px * 150% = 36px
 
+## width、height
+  width 和 height 的百分比是相对于其父元素的，但是当父元素没有显式的指明 width 和 height 时，当前节点的 width 和 height 则默认为 auto
+
+## margin、padding
+  margin 和 padding 的百分比都是相对于元素的 width 进行计算的
+
+## border-radius
+  border-radius 的百分比 是相对元素的 width 和 height
+  
+  举个例子：
+  ```html
+    <div class="container"></div>
+  ```
+
+  ```css    
+    .container {
+      width: 300px;
+      height: 200px;
+      border-radius: 50%;
+    }
+  ```
+
+## top、right、bottom、left
+
 ## 参考
 
 
