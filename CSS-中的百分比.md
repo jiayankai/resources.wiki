@@ -121,9 +121,11 @@
 
   在相对定位下，top 和 left 属性相对于当前位置的左上角为基准，bottom 和 right 则相对于当前位置的右下角为基准
 
-  在绝对定位下，以上属性是以向上最近一个部位静态定位的父元素未基准
+  在绝对定位下，以上属性是以向上最近一个不为静态定位的父元素为基准
   
 ## 参考
 
 
 > [https://www.w3cplus.com/css/a-percentage-unit-in-css.html](https://www.w3cplus.com/css/a-percentage-unit-in-css.html)
+
+> http://dangoying.ink/CSS%E4%B8%AD%E7%9A%84%E7%99%BE%E5%88%86%E6%AF%94%E8%AE%A1%E7%AE%97.html
