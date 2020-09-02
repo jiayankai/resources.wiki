@@ -87,8 +87,18 @@
 ## width、height
   width 和 height 的百分比是相对于其父元素的，但是当父元素没有显式的指明 width 和 height 时，当前节点的 width 和 height 则默认为 auto
 
+  在正常文档流下，父元素有显式的 width 和 height 时，百分比相对于 父元素的内容 width 和 height ，即 content；在绝对定位下，width 和 height 则相对于 父元素的内部总 width 和 height ，即 padding + content
+
 ## margin、padding
   margin 和 padding 的百分比都是相对于元素的 width 进行计算的
+
+  同样，在正常文档流下，是相对于 父元素的 content 的width 计算；在绝对定位下，则相对于 padding + content
+
+## transform
+
+  transform 中的百分比 是相对于元素本身的 width 和 height 进行计算的
+
+  > 所以解释了为什么在进行垂直居中时，推荐使用 transform ，而不能使用 margin，因为 transform 更适用于不定高的元素的垂直居中
 
 ## border-radius
   border-radius 的百分比 是相对元素的 width 和 height
@@ -107,7 +117,12 @@
   ```
 
 ## top、right、bottom、left
+  在正常文档流下，即没有定位的情况下，以上属性无意义
 
+  在相对定位下，top 和 left 属性相对于当前位置的左上角为基准，bottom 和 right 则相对于当前位置的右下角为基准
+
+  在绝对定位下，以上属性是以向上最近一个部位静态定位的父元素未基准
+  
 ## 参考
 
 
